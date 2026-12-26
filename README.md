@@ -1,9 +1,9 @@
 # Byte Golf: swap every adjacent pair on each line
 
 make.fun entry for the "Byte Golf: swap every adjacent pair on each line" bounty.
-Writes one UTF-8 line (a short swap-themed sentence plus a single trailing newline) to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
-Pure Python stdlib, no dependencies, created with `os.makedirs(..., exist_ok=True)`.
+`main.ts` (Node 22, stdlib only) reads the single `*.in` file in `$MAKEFUN_INPUT_DIR` (or `/input`),
+swaps code points in pairs (1&2, 3&4, ...) on every line — odd last character stays, emoji stay whole —
+and writes `$MAKEFUN_OUTPUT_DIR` (or `/output`) as `<id>.out`, preserving lines and the single trailing LF.
 Ranked by compressed source size, so the code stays minimal.
 
 [![make.fun · u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2)
